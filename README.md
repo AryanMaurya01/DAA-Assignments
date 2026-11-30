@@ -9,3 +9,5 @@
 | 2 | Algorithm Performance Measurement & Analysis | [PDF](Lab2_Complete_Report_Aryan_Maurya.pdf) |
 | 3 | Smart Resource Allocation and Scheduling System using Greedy Algorithms | [PDF](Lab3_Complete_Report_Aryan_Maurya.pdf) |
 | 4 | Smart Optimization Assistant using Dynamic Programming | [PDF](Lab4_Complete_Report_Aryan_Maurya.pdf) |
+
+**All four labs in one file:** [DAA_Lab_Reports_1-4_Aryan_Maurya.pdf](DAA_Lab_Reports_1-4_Aryan_Maurya.pdf)
